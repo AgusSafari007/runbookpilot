@@ -14,6 +14,12 @@ every step is evidence-linked, and destructive steps are flagged
 `NEEDS HUMAN APPROVAL` instead of being silently recommended. The agent
 plans; humans execute. Nothing is ever auto-run.
 
+**For judges:** slide deck (9 slides) in
+[`presentation/RunbookPilot_Presentation.pptx`](presentation/RunbookPilot_Presentation.pptx),
+readable text version in [`PRESENTATION.md`](PRESENTATION.md), 2–3 minute
+demo walkthrough in [`DEMO.md`](DEMO.md), and generated sample reports in
+[`reports/`](reports/).
+
 ## How Superlinked SIE is used (four capabilities)
 
 All inference goes through Superlinked's **SIE (Superlinked Inference
@@ -96,7 +102,7 @@ export SIE_BASE_URL=http://localhost:8080   # no key needed locally
 
 ## Sample output (inc-001, offline backend)
 
-![screenshot placeholder](docs/screenshot-demo.png)
+![RunbookPilot demo: triage inc-001 and selftest output](docs/screenshot-demo.png)
 
 ```
 # Triage report - inc-001: checkout-api pods OOMKilled, checkout errors rising
@@ -124,6 +130,10 @@ runbookpilot/
 data/            # 8 synthetic runbooks, 4 synthetic incidents
 tests/           # retrieval accuracy, extraction, guardrails, determinism
 reports/         # generated triage reports from the demo run
+presentation/    # 9-slide deck (problem, approach, architecture, demo)
+PRESENTATION.md  # readable text version of the deck
+DEMO.md          # 2-3 minute demo walkthrough script
+docs/            # demo screenshot
 ```
 
 ## Why this design
